@@ -3,5 +3,7 @@ function add(a,b){
 }
 add(2,5)
 add(9,5)
-add(40,42)
+add(40,6)
 
+add(9,7)
+add(8,7)
