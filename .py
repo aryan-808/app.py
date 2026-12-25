@@ -263,23 +263,38 @@
 
 
 
-from abc import ABC, abstractmethod
-class Shape:
-    @abstractmethod
-    def area(self):
-        pass
-    @abstractmethod
-    def perimeter(self):
-        pass
-class Circle(Shape):
-    def __init__(self,radius):
-        self.radius=radius
-    def area(self):
-        print(self.radius*self.radius*3.1415)
-    def perimeter(self):
-        print(2*(self.radius)*3.1415)
-rec=Circle(5)
-rec.area()
-rec.perimeter()
+# from abc import ABC, abstractmethod
+# class Shape:
+#     @abstractmethod
+#     def area(self):
+#         pass
+#     @abstractmethod
+#     def perimeter(self):
+#         pass
+# class Circle(Shape):
+#     def __init__(self,radius):
+#         self.radius=radius
+#     def area(self):
+#         print(self.radius*self.radius*3.1415)
+#     def perimeter(self):
+#         print(2*(self.radius)*3.1415)
+# rec=Circle(5)
+# rec.area()
+# rec.perimeter()
 
-        
+class Teaacher:
+    def __init__(self,name:str):
+        self.__name=name #private attribute
+    def getter(self):
+        return self.__name
+    def teach(self,s:"Salute"):
+        print(f"{self.__name} is teaching {s.getter()}")
+class Salute:
+    def __init__(self,name:str):
+        self.__name=name
+    def getter(self):
+        return self.__name
+
+t=Teaacher("tripathi")
+s=Salute("bhootnike")
+t.teach(s)
